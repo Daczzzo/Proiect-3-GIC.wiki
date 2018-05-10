@@ -4,7 +4,7 @@ AB
 A
 aaAbbb
 A
-#
+lambda(care in fisier este notat cu diez)
 B
 ccBd
 B
